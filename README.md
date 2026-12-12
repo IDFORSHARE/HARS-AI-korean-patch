@@ -1,4 +1,4 @@
-# HIROTONFA's American Revolution Smuggler 한글패치
+# HIROTONFA's American Revolution Smuggler AI 한글패치
 
 > ## 📥 다운로드는 오른쪽 [Releases]] ((https://github.com/IDFORSHARE/HARS-AI-korean-patch/releases))
 > 초록색 **Code** 버튼으로 받는 건 패치 파일이 아닙니다.
